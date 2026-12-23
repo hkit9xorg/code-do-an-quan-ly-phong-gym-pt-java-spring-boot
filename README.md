@@ -2,9 +2,9 @@
 
 Đồ án CNTT quản lý phòng gym Java Spring Boot: hội viên, gói tập, lịch PT chống trùng giờ, chỉ số cơ thể, doanh thu, kèm báo cáo Word 26 trang và slide.
 
-![Sơ đồ Use Case](https://hotrolaptrinh.github.io/img/w00011-v2/preview-so-do-use-case.webp)
+![Sơ đồ Use Case](https://hotrolaptrinh.github.io/img/w011-v2/preview-so-do-use-case.webp)
 
-> Repo giới thiệu đề tài W00011. Mã nguồn đầy đủ không công khai tại đây; xem ảnh giao diện, video demo, tài liệu và điều kiện bàn giao tại trang sản phẩm.
+> Repo giới thiệu đề tài W011. Mã nguồn đầy đủ không công khai tại đây; xem ảnh giao diện, video demo, tài liệu và điều kiện bàn giao tại trang sản phẩm.
 
 ## Đề tài giải quyết gì?
 
@@ -35,6 +35,6 @@ Báo cáo Word 26 trang, slide 10 trang, 10 sơ đồ, 6 ảnh giao diện và d
 
 ## Xem demo và chi tiết
 
-[W00011 trên Hỗ Trợ Lập Trình](https://hotrolaptrinh.github.io/products/w00011-quan-ly-phong-gym-pt/)
+[W011 trên Hỗ Trợ Lập Trình](https://hotrolaptrinh.github.io/products/w011-quan-ly-phong-gym-pt/)
 
 Từ khóa: code đồ án, đồ án CNTT, source code đồ án, báo cáo đồ án, code đồ án quản lý phòng gym và pt java spring boot.
